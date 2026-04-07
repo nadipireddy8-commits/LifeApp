@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Life Care</string>
+    <string name="gemini_api_key"><!-- ADD YOUR GEMINI API KEY HERE --></string>
+    <string name="home_title">Welcome Home</string>
+    <string name="home_motivation">Your personal AI companion is here to care for you! 🌟 Track activities, set goals, and get daily motivation.</string>
+    <string name="log_action">Log Action</string>
+    <string name="status">Status</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="goals">Goals</string>
+    <string name="chat">AI Chat</string>
+</resources>
+
